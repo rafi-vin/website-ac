@@ -1,0 +1,24 @@
+.content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.content img {
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+}
+h1 {
+  font-size: 26px;
+  color: #333;
+  margin-top: 20px;
+}
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-top: 15px;
+}
