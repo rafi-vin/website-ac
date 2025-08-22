@@ -95,6 +95,7 @@ header {
   align-items: center;
   padding-bottom: 10px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 20px;
 }
 
 .contact-info span {
@@ -106,9 +107,27 @@ header {
   margin-right: 5px;
 }
 
-.social-icons a {
-  margin-left: 15px;
+.contact-info {
+  display: flex;
+  align-items: center;
   font-size: 14px;
+  margin-right: 0;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.social-icons a {
+  font-size: 18px;
+  color: white;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #4d9fff;
 }
 
 nav {
